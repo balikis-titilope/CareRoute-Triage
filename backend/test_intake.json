@@ -1,0 +1,11 @@
+{
+  "patient_name": "Jane Doe",
+  "email": "jane@example.com",
+  "raw_responses": {
+    "What brings you here today?": "I have been feeling very anxious and overwhelmed for months. I cannot stop worrying and it is affecting my work.",
+    "How long have you felt this way?": "About 4 months now, getting worse each week.",
+    "Are you sleeping okay?": "No, I wake up at 3am every night with racing thoughts and cannot get back to sleep.",
+    "Have you ever had thoughts of harming yourself?": "No, never.",
+    "Are you interested in therapy or medication?": "I think therapy would help. I am open to psychiatry if recommended."
+  }
+}
